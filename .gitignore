@@ -1,0 +1,22 @@
+# Configuración y credenciales
+.env
+.env.*
+!.env.example
+database.php
+config/database.php
+
+# Dependencias
+/vendor/
+/node_modules/
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Copias de seguridad y volcados
+*.sql
+*.sql.gz
+*.bak
+*.old
