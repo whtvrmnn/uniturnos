@@ -120,3 +120,38 @@ El proyecto forma parte de una actividad académica orientada al desarrollo web,
 
 Proyecto académico desarrollado en equipo.
 
+## Capturas de pantalla
+
+A continuación se presentan algunas vistas de UniTurnos durante su ejecución en el entorno local.
+
+### Inicio de sesión
+
+![Inicio de sesión](assets/screenshots/01-inicio-sesion.png)
+
+### Panel de administración
+
+![Panel de administración](assets/screenshots/02-panel-administrador.png)
+
+### Administración de usuarios
+
+![Administración de usuarios](assets/screenshots/03-administracion-usuarios.png)
+
+### Disponibilidad docente
+
+![Disponibilidad docente](assets/screenshots/04-disponibilidad-docente.png)
+
+### Solicitud de citas
+
+![Solicitud de citas](assets/screenshots/05-solicitud-citas.png)
+
+### Gestión de citas
+
+![Gestión de citas](assets/screenshots/06-gestion-citas-docente.png)
+
+### Notificaciones
+
+![Notificaciones](assets/screenshots/08-notificaciones.png)
+
+### Estructura de la base de datos
+
+![Estructura de la base de datos](assets/screenshots/09-estructura-base-datos.png)
