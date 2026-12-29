@@ -104,7 +104,7 @@ Los principales archivos de la aplicación son:
 | `index.php` | Inicio de sesión y panel principal. |
 | `usuarios.php` | Administración de usuarios. |
 | `citas.php` | Solicitud de citas por estudiantes. |
-| `docente.php` | Gestión de citas por docentes. |
+| `docente.php` | Panel docente por docentes. |
 | `disponibilidad.php` | Administración de horarios disponibles. |
 | `database.php` | Configuración privada de conexión a la base de datos. |
 
@@ -144,9 +144,9 @@ A continuación se presentan algunas vistas de UniTurnos durante su ejecución e
 
 ![Solicitud de citas](assets/screenshots/05-solicitud-citas.png)
 
-### Gestión de citas
+### Panel docente
 
-![Gestión de citas](assets/screenshots/06-gestion-citas-docente.png)
+![Panel docente](assets/screenshots/06-gestion-citas-docente.png)
 
 ### Notificaciones
 
